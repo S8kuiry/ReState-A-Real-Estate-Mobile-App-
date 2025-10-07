@@ -1,3 +1,11 @@
+
+# 📱 JSM_Restate — Expo App Preview
+
+🔗 **Scan this QR code or open this link to view the app on Expo:**  
+[https://expo.dev/preview/update?message=Initial+release&updateRuntimeVersion=1.0.0&createdAt=2025-10-07T03%3A06%3A28.394Z&slug=exp&projectId=66c3a32f-da46-4383-adfc-faadf0bd4343&group=e296d48b-2d68-49c4-b432-5ccca1f9141e](https://expo.dev/preview/update?message=Initial+release&updateRuntimeVersion=1.0.0&createdAt=2025-10-07T03%3A06%3A28.394Z&slug=exp&projectId=66c3a32f-da46-4383-adfc-faadf0bd4343&group=e296d48b-2d68-49c4-b432-5ccca1f9141e)
+
+---
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
